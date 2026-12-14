@@ -1,0 +1,246 @@
+-------------------- Log Start | Sat Dec 12 19:17:25 2026 --------------------
+platform: Linux-6.12.75+rpt-rpi-v7-armv7l-with-glibc2.36
+data_path: /home/smccrory/printer_data
+is_default_data_path: False
+config_file: /home/smccrory/printer_data/config/moonraker.conf
+backup_config: /home/smccrory/printer_data/config/.moonraker.conf.bkp
+startup_warnings: []
+verbose: False
+debug: False
+asyncio_debug: False
+is_backup_config: False
+is_python_package: False
+instance_uuid: 3ea322c82223402d9fc6a896dcccb0d4
+unix_socket_path: /home/smccrory/printer_data/comms/moonraker.sock
+structured_logging: False
+software_version: v0.10.0-10-gfb257f8
+git_branch: master
+git_remote: origin
+git_repo_url: https://github.com/Arksine/moonraker.git
+modified_files: []
+unofficial_components: []
+log_file: /home/smccrory/printer_data/logs/moonraker.log
+python_version: 3.11.2 (main, Apr 28 2025, 14:11:48) [GCC 12.2.0]
+launch_args: /home/smccrory/moonraker-env/bin/python /home/smccrory/moonraker/moonraker/moonraker.py -d /home/smccrory/printer_data
+msgspec_enabled: False
+uvloop_enabled: False
+
+#################### Moonraker Configuration ####################
+
+[server]
+host = 0.0.0.0
+port = 7125
+klippy_uds_address = /home/smccrory/printer_data/comms/klippy.sock
+
+[authorization]
+trusted_clients = 
+	10.0.0.0/8
+	127.0.0.0/8
+	169.254.0.0/16
+	172.16.0.0/12
+	192.168.0.0/16
+	FE80::/10
+	::1/128
+cors_domains = 
+	*.lan
+	*.local
+	*://localhost
+	*://localhost:*
+	*://my.mainsail.xyz
+	*://app.fluidd.xyz
+
+[octoprint_compat]
+
+[history]
+
+[file_manager]
+enable_object_processing = True
+
+[update_manager]
+channel = dev
+refresh_interval = 168
+
+[update_manager mainsail-config]
+type = git_repo
+primary_branch = master
+path = ~/mainsail-config
+origin = https://github.com/mainsail-crew/mainsail-config.git
+managed_services = klipper
+
+[update_manager mainsail]
+type = web
+channel = stable
+repo = mainsail-crew/mainsail
+path = ~/mainsail
+
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+managed_services = crowsnest
+install_script = tools/pkglist.sh
+
+[update_manager klipper-macros]
+type = git_repo
+origin = https://github.com/jschuh/klipper-macros.git
+path = ~/printer_data/config/klipper-macros
+primary_branch = main
+is_system_service = False
+managed_services = klipper
+
+[update_manager mobileraker]
+type = git_repo
+path = ~/mobileraker_companion
+origin = https://github.com/Clon1998/mobileraker_companion.git
+primary_branch = main
+managed_services = mobileraker
+virtualenv = ~/mobileraker-env
+requirements = scripts/mobileraker-requirements.txt
+install_script = scripts/install.sh
+
+[update_manager timelapse]
+type = git_repo
+primary_branch = main
+path = ~/moonraker-timelapse
+origin = https://github.com/mainsail-crew/moonraker-timelapse.git
+managed_services = klipper moonraker
+
+[timelapse]
+output_path = ~/printer_data/timelapse/
+frame_path = /tmp/timelapse/printer
+
+#################################################################
+All Configuration Files:
+/home/smccrory/printer_data/config/moonraker.conf
+#################################################################
+Loading Sqlite database provider. Sqlite Version: 3.40.1
+Unsafe Shutdown Count: 22
+
+System Info:
+
+***python***
+  version: (3, 11, 2, 'final', 0)
+  version_string: 3.11.2 (main, Apr 28 2025, 14:11:48) [GCC 12.2.0]
+
+***cpu_info***
+  cpu_count: 4
+  bits: 32bit
+  processor: armv7l
+  cpu_desc: ARMv7 Processor rev 4 (v7l)
+  serial_number: 4ec05eff
+  hardware_desc: BCM2835
+  model: Raspberry Pi 3 Model B Plus Rev 1.3
+  total_memory: 943112
+  memory_units: kB
+
+***sd_info***
+  manufacturer_id: 03
+  manufacturer: Sandisk
+  oem_id: 5344
+  product_name: SC32G
+  product_revision: 8.0
+  serial_number: ecdf1fc6
+  manufacturer_date: 10/2017
+  capacity: 29.7 GiB
+  total_bytes: 31914983424
+
+***distribution***
+  name: Raspbian GNU/Linux 12 (bookworm)
+  id: raspbian
+  version: 12
+  version_parts: {'major': '12', 'minor': '', 'build_number': ''}
+  like: debian
+  codename: bookworm
+  release_info: {}
+  kernel_version: 6.12.75+rpt-rpi-v7
+
+***virtualization***
+  virt_type: none
+  virt_identifier: none
+
+***network***
+
+***canbus***
+
+***Allowed Services***
+  klipper_mcu
+  webcamd
+  MoonCord
+  KlipperScreen
+  moonraker-telegram-bot
+  moonraker-obico
+  sonar
+  crowsnest
+  octoeverywhere
+  ratos-configurator
+  mobileraker
+Module libcamera unavailable, import failed
+
+Systemd unit moonraker.service:
+unit_name: moonraker.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['network-online.target', 'system.slice', '-.mount', 'sysinit.target']
+**After=['systemd-journald.socket', 'system.slice', 'network-online.target', '-.mount', 'sysinit.target', 'basic.target']
+**SupplementaryGroups=['moonraker-admin']
+**EnvironmentFiles=/home/smccrory/printer_data/systemd/moonraker.env
+**ExecStart=/home/smccrory/moonraker-env/bin/python $MOONRAKER_ARGS
+**WorkingDirectory=/home/smccrory/moonraker
+**FragmentPath=/etc/systemd/system/moonraker.service
+**Description=API Server for Klipper SV1
+**User=smccrory
+
+Systemd unit klipper.service:
+unit_name: klipper.service
+is_default: True
+manager: systemd
+Properties:
+**Requires=['-.mount', 'system.slice', 'sysinit.target']
+**After=['network-online.target', 'klipper-mcu.service', 'system.slice', 'basic.target', 'systemd-journald.socket', '-.mount', 'sysinit.target']
+**SupplementaryGroups=[]
+**EnvironmentFiles=/home/smccrory/printer_data/systemd/klipper.env
+**ExecStart=/home/smccrory/klippy-env/bin/python $KLIPPER_ARGS
+**WorkingDirectory=/home/smccrory/klipper
+**FragmentPath=/etc/systemd/system/klipper.service
+**Description=Klipper 3D Printer Firmware SV1
+**User=smccrory
+Git Repo moonraker: Warnings detected:
+  Repo has untracked source files: ['moonraker/components/timelapse.py']
+Git Repo klipper: No warnings detected
+Git Repo mainsail-config: No warnings detected
+Git Repo crowsnest: Warnings detected:
+  Repo is corrupt
+Git Repo klipper-macros: No warnings detected
+Git Repo mobileraker: No warnings detected
+Git Repo timelapse: No warnings detected
+Klipper Version: v0.13.0-573-g644cda5ec
+CPU Throttled Flags: ['Temperature Limit Active', 'Previously Temperature Limited']
+2026-12-12 14:17:25,626 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 192.168.4.59
+2026-12-12 14:17:25,631 [application.py:log_request()] - 101 GET /websocket (192.168.4.59) [_TRUSTED_USER_] 6.01ms
+2026-12-12 14:17:25,631 [websockets.py:open()] - Websocket Opened: ID: 1945766704, Proxied: False, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0, Host Name: ender3s1.local
+2026-12-12 14:17:25,889 [websockets.py:on_close()] - Websocket Closed: ID: 1945766704 Close Code: None, Close Reason: None, Pong Time Elapsed: 0.26
+2026-12-12 14:17:25,978 [application.py:log_request()] - 101 GET /websocket (192.168.4.59) [_TRUSTED_USER_] 3.30ms
+2026-12-12 14:17:25,978 [websockets.py:open()] - Websocket Opened: ID: 1945348144, Proxied: False, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0, Host Name: ender3s1.local
+2026-12-12 14:17:26,177 [file_manager.py:get_file_list()] - Updating File List <config>...
+2026-12-12 14:18:09,885 [websockets.py:on_close()] - Websocket Closed: ID: 1945348144 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 3.89
+2026-12-12 14:36:14,327 [authorization.py:_check_trusted_connection()] - Trusted Connection Detected, IP: 192.168.4.197
+2026-12-12 14:36:14,456 [application.py:prepare()] - Upload Request Received from 192.168.4.197
+Content-Type: multipart/form-data; boundary=------------------------f3b95070d55e9464
+2026-12-12 14:36:15,908 [application.py:post()] - Processing Uploaded File: zippocase_stronger__ASA-GF_0.6mm_0.2lh_40m.gcode
+2026-12-12 14:36:16,417 [shell_command.py:pipe_data_received()] - INFO:metadata:File 'zippocase_stronger__ASA-GF_0.6mm_0.2lh_40m.gcode' currently supports cancellation, processing aborted
+
+2026-12-12 14:36:16,632 [shell_command.py:_check_proc_success()] - Command (/home/smccrory/moonraker-env/bin/python /home/smccrory/moonraker/moonraker/components/file_manager/metadata.py -c /tmp/metacfg-0jn0i2t9.json) successfully finished
+2026-12-12 14:36:16,634 [klippy_apis.py:start_print()] - Requesting Job Start, filename = zippocase_stronger__ASA-GF_0.6mm_0.2lh_40m.gcode
+2026-12-12 14:36:16,657 [application.py:log_request()] - 201 POST /server/files/upload (192.168.4.197) [_TRUSTED_USER_] 2201.38ms
+2026-12-12 14:36:16,778 [job_state.py:_send_job_event()] - Job Started: zippocase_stronger__ASA-GF_0.6mm_0.2lh_40m.gcode
+2026-12-12 14:37:42,881 [application.py:log_request()] - 101 GET /websocket (192.168.4.197) [_TRUSTED_USER_] 2.34ms
+2026-12-12 14:37:42,881 [websockets.py:open()] - Websocket Opened: ID: 1934822320, Proxied: True, User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15, Host Name: ender3s1.local
+2026-12-12 14:37:42,905 [websockets.py:_handle_identify()] - Websocket 1934822320 Client Identified - Name: mainsail, Version: 2.17.0, Type: web
+2026-12-12 14:37:46,854 [application.py:log_request()] - 404 GET /server/files/gcodes/.thumbs/WPXPLOR%2048%20Tool__PETG_0.6mm_0.2lh_2h3m-32x32.png?timestamp=1797016830168 (192.168.4.197) [_TRUSTED_USER_] 5.09ms
+2026-12-12 14:39:06,998 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 60.00 seconds
+2026-12-12 14:40:06,999 [klippy_connection.py:wait()] - Request 'gcode/script' pending: 120.00 seconds
+2026-12-12 15:22:31,705 [websockets.py:on_close()] - Websocket Closed: ID: 1934822320 Close Code: 1001, Close Reason: None, Pong Time Elapsed: 7.64
+2026-12-12 15:39:53,993 [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 192.168.4.59
+2026-12-12 15:39:53,994 [authorization.py:_prune_conn_handler()] - Trusted Connection Expired, IP: 192.168.4.197
+2026-12-12 16:09:19,294 [websockets.py:on_close()] - Websocket Closed: ID: 1924903280 Close Code: None, Close Reason: None, Pong Time Elapsed: 15.65

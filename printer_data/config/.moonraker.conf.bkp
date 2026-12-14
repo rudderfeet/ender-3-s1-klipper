@@ -44,13 +44,6 @@ channel = stable
 repo = mainsail-crew/mainsail
 path = ~/mainsail
 
-[update_manager crowsnest]
-type = git_repo
-path = ~/crowsnest
-origin = https://github.com/mainsail-crew/crowsnest.git
-managed_services = crowsnest
-install_script = tools/pkglist.sh
-
 [update_manager klipper-macros]
 type = git_repo
 origin = https://github.com/jschuh/klipper-macros.git
@@ -80,13 +73,13 @@ managed_services = klipper moonraker
 output_path = ~/printer_data/timelapse/
 frame_path = /tmp/timelapse/printer
 
-[power basement_lights]
-type = tplink_smartplug
-address = 192.168.4.48
-port = 9999
-off_when_shutdown = False
-on_when_job_queued = True
-locked_while_printing = False
-restart_klipper_when_powered = False
-bound_services = 
+[update_manager crowsnest]
+type = git_repo
+path = ~/crowsnest
+origin = https://github.com/mainsail-crew/crowsnest.git
+primary_branch = v5
+managed_services = crowsnest
+system_dependencies = system-dependencies.json
+virtualenv = ~/crowsnest-env
+requirements = requirements.txt
 
