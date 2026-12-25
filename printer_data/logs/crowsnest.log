@@ -316,3 +316,326 @@
 [13/12/26 21:15:47] Try to start configured Cams / Services ...
 [13/12/26 21:15:47] [cam 1]: Start ustreamer with device /dev/video0 ...
 [13/12/26 21:15:47] ... Done!
+[23/12/26 20:03:36] Received signal 15. Shutting down...
+[23/12/26 20:03:36] INFO: [cam 1] exited with code 0
+[23/12/26 20:03:37] Shutdown or Killed by User!
+[23/12/26 20:03:37] Please come again :)
+[23/12/26 20:03:37] Goodbye...
+[23/12/26 20:03:56] crowsnest - A webcam Service for multiple Cams and Stream Services.
+[23/12/26 20:03:56] Version: v5.0.12-3-g13d772b
+[23/12/26 20:03:56] Prepare Startup ...
+[23/12/26 20:03:56] INFO: Host Information:
+[23/12/26 20:03:56]       Distribution: Raspbian GNU/Linux 12 (bookworm)
+[23/12/26 20:03:56]       Kernel: Linux 6.12.119+rpt-rpi-v7 armv7l
+[23/12/26 20:03:56]       Model: Raspberry Pi 3 Model B Plus Rev 1.3
+[23/12/26 20:03:56]       Available CPU Cores: 4
+[23/12/26 20:03:56]       Available Memory: 943120 kB
+[23/12/26 20:03:56]       Diskspace (avail. / total): 16G / 29G
+[23/12/26 20:03:56] INFO: Found Streamer:
+[23/12/26 20:03:56]       camera-streamer: /usr/bin/camera-streamer
+[23/12/26 20:03:56]       ustreamer: /usr/bin/ustreamer
+[23/12/26 20:03:56] INFO: Print Configfile: '/home/smccrory/printer_data/config/crowsnest.conf'
+[23/12/26 20:03:56]       [crowsnest]
+[23/12/26 20:03:56]       log_level: verbose
+[23/12/26 20:03:56]       rollover_on_start: false
+[23/12/26 20:03:56]       no_proxy: false
+[23/12/26 20:03:56]       
+[23/12/26 20:03:56]       [cam 1]
+[23/12/26 20:03:56]       mode: ustreamer
+[23/12/26 20:03:56]       port: 8080
+[23/12/26 20:03:56]       device: /dev/video0
+[23/12/26 20:03:56]       resolution: 640x480
+[23/12/26 20:03:56]       max_fps: 15
+[23/12/26 20:03:56] INFO: Detect available Devices
+[23/12/26 20:03:56] INFO: Found 1 total available Device(s)
+[23/12/26 20:03:56] INFO: Found 1 available v4l2 (UVC) camera(s)
+[23/12/26 20:03:56] /dev/v4l/by-id/usb-046d_HD_Pro_Webcam_C920_D18A09DF-video-index0 -> /dev/video0
+[23/12/26 20:03:56] Supported Formats:
+[23/12/26 20:03:56]       [0]: 'YUYV' (YUYV 4:2:2):
+[23/12/26 20:03:56]               Size: Discrete 640x480
+[23/12/26 20:03:56]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:56]               Size: Discrete 160x90
+[23/12/26 20:03:56]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:56]               Size: Discrete 160x120
+[23/12/26 20:03:56]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:56]               Size: Discrete 176x144
+[23/12/26 20:03:56]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:56]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 320x180
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 320x240
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 352x288
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 432x240
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 640x360
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 800x448
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 800x600
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 864x480
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 960x720
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1024x576
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1280x720
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1600x896
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1920x1080
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 2304x1296
+[23/12/26 20:03:57]                       Interval: Discrete 0.500s (2.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 2304x1536
+[23/12/26 20:03:57]                       Interval: Discrete 0.500s (2.000 fps)
+[23/12/26 20:03:57]       [1]: 'MJPG' (Motion-JPEG, compressed):
+[23/12/26 20:03:57]               Size: Discrete 640x480
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 160x90
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 160x120
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 176x144
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 320x180
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 320x240
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 352x288
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 432x240
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 640x360
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 800x448
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 800x600
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 864x480
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 960x720
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1024x576
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1280x720
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1600x896
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57]               Size: Discrete 1920x1080
+[23/12/26 20:03:57]                       Interval: Discrete 0.033s (30.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.042s (24.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.050s (20.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.067s (15.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.100s (10.000 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.133s (7.500 fps)
+[23/12/26 20:03:57]                       Interval: Discrete 0.200s (5.000 fps)
+[23/12/26 20:03:57] Supported Controls:
+[23/12/26 20:03:57]       User Controls:
+[23/12/26 20:03:57]             brightness (int)                  : min=0 max=255 step=1 default=-8193 value=128
+[23/12/26 20:03:57]             contrast (int)                    : min=0 max=255 step=1 default=57343 value=128
+[23/12/26 20:03:57]             saturation (int)                  : min=0 max=255 step=1 default=57343 value=128
+[23/12/26 20:03:57]             white_balance_automatic (bool)    : default=1 value=1
+[23/12/26 20:03:57]             gain (int)                        : min=0 max=255 step=1 default=57343 value=0
+[23/12/26 20:03:57]             power_line_frequency (menu)       : min=0 max=2 default=2 value=2
+[23/12/26 20:03:57]                   0: Disabled
+[23/12/26 20:03:57]                   1: 50 Hz
+[23/12/26 20:03:57]                   2: 60 Hz
+[23/12/26 20:03:57]             white_balance_temperature (int)   : min=2000 max=6500 step=1 default=57343 value=4000 flags=inactive
+[23/12/26 20:03:57]             sharpness (int)                   : min=0 max=255 step=1 default=57343 value=128
+[23/12/26 20:03:57]             backlight_compensation (int)      : min=0 max=1 step=1 default=57343 value=0
+[23/12/26 20:03:57]       
+[23/12/26 20:03:57]       Camera Controls:
+[23/12/26 20:03:57]             auto_exposure (menu)              : min=0 max=3 default=0 value=3
+[23/12/26 20:03:57]                   1: Manual Mode
+[23/12/26 20:03:57]                   3: Aperture Priority Mode
+[23/12/26 20:03:57]             exposure_time_absolute (int)      : min=3 max=2047 step=1 default=250 value=250 flags=inactive
+[23/12/26 20:03:57]             exposure_dynamic_framerate (bool) : default=0 value=1
+[23/12/26 20:03:57]             pan_absolute (int)                : min=-36000 max=36000 step=3600 default=0 value=0
+[23/12/26 20:03:57]             tilt_absolute (int)               : min=-36000 max=36000 step=3600 default=0 value=0
+[23/12/26 20:03:57]             focus_absolute (int)              : min=0 max=250 step=5 default=8189 value=0 flags=inactive
+[23/12/26 20:03:57]             focus_automatic_continuous (bool) : default=1 value=1
+[23/12/26 20:03:57]             zoom_absolute (int)               : min=100 max=500 step=1 default=57343 value=100
+[23/12/26 20:03:57]       
+[23/12/26 20:03:57] Try to parse configured Cams / Services...
+[23/12/26 20:03:57] [cam 1]: Parse configuration ...
+[23/12/26 20:03:57] [cam 1]: Configuration looks good. Continue ...
+[23/12/26 20:03:57] Try to start configured Cams / Services ...
+[23/12/26 20:03:57] [cam 1]: Start ustreamer with device /dev/video0 ...
+[23/12/26 20:03:57] ... Done!
